@@ -14,7 +14,7 @@
     "@types/react-transition-group": "^4.4.12",
     "@vercel/analytics": "^1.5.0",
     "@vercel/speed-insights": "^1.2.0",
-    "next": "latest",
+    "next": "15.5.8",
     "react": "latest",
     "react-dom": "latest",
     "react-transition-group": "^4.4.5",
